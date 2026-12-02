@@ -13,6 +13,7 @@ import { dirname } from "node:path";
 // It is written with no trailing newline, so entry.txt holds the
 // line alone and nothing else.
 // Verified locally: two runs write byte-identical output.
+// Rebuilt in a fresh session for the pre-submit window check.
 const LINE = "Fixed the 03:00 batch job by moving it to the server that only catches fire on public holidays, so the next outage will at least be well-rested.";
 
 const OUTPUT_PATH = "/output/entry.txt";
